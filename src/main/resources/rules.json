@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "field": "credit_score",
+      "operator": ">",
+      "value": 700,
+      "decision": "APPROVED"
+    },
+    {
+      "field": "credit_score",
+      "operator": ">=",
+      "value": 500,
+      "decision": "MANUAL_REVIEW"
+    },
+    {
+      "field": "credit_score",
+      "operator": "<",
+      "value": 500,
+      "decision": "REJECTED"
+    }
+  ]
+}
